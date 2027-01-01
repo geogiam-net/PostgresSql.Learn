@@ -1,0 +1,13 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/.vs
+/src/PostgresSql.Learn.Application/bin/Debug/net11.0
+/src/PostgresSql.Learn.Application/obj
+/src/PostgresSql.Learn.Backend.Api/bin/Debug/net11.0
+/src/PostgresSql.Learn.Backend.Api/obj
+/src/PostgresSql.Learn.Domain/bin/Debug/net11.0
+/src/PostgresSql.Learn.Domain/obj
+/src/PostgresSql.Learn.Infrastructure.PgRepository/bin/Debug/net11.0
+/src/PostgresSql.Learn.Infrastructure.PgRepository/obj

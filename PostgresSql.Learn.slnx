@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="src/PostgresSql.Learn.Backend.Api/PostgresSql.Learn.Backend.Api.csproj" />
+  <Project Path="src/PostgresSql.Learn.Application/PostgresSql.Learn.Application.csproj" />
+  <Project Path="src/PostgresSql.Learn.Domain/PostgresSql.Learn.Domain.csproj" />
+  <Project Path="src/PostgresSql.Learn.Infrastructure.PgRepository/PostgresSql.Learn.Infrastructure.PgRepository.csproj" />
+</Solution>
